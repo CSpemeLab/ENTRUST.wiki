@@ -20,18 +20,18 @@ Below is a selection of recent scientific articles authored by ENTRUST contribut
 ### 🧠 Generative Digital Twins: A Novel Approach in the IoT Edge-Cloud Continuum  
 **Authors**: Claudio Savaglio et al.  
 **Journal**: *IEEE Internet of Things Magazine* (Submitted, 2024)  
-🔗 [View on Google Scholar](https://ieeexplore.ieee.org/abstract/document/10638534)
+🔗 [Link](https://ieeexplore.ieee.org/abstract/document/10638534)
 
 ---
 
 ### 🌐 Leading Smart Environments towards the Future Internet through Name Data Networking: A Survey  
 **Authors**: Rafiq Ul Islam, Claudio Savaglio, Giancarlo Fortino  
 **Journal**: *Future Generation Computer Systems*, 2025  
-🔗 [DOI: 10.1016/j.future.2024.107754](https://www.sciencedirect.com/science/article/pii/S0167739X25000494)
+🔗 [Link](https://www.sciencedirect.com/science/article/pii/S0167739X25000494)
 
 ---
 
 ### 🏥 Healthiness and Safety of Smart Environments through Edge Intelligence and Internet of Things Technologies  
 **Authors**: Rafiq Ul Islam, Pasquale Mazzei, Claudio Savaglio  
 **Journal**: *Future Internet*, Vol. 16, No. 10 (2024), Article 373  
-🔗 [Read on MDPI](https://www.mdpi.com/1999-5903/16/10/373)
+🔗 [Link](https://www.mdpi.com/1999-5903/16/10/373)
